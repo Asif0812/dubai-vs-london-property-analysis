@@ -1,0 +1,17 @@
+# raw and large data (not uploaded)
+data/raw/
+data/clean/*.csv
+!data/clean/risk_summary.csv
+!data/clean/correlations.csv
+!data/clean/quarterly_stats.csv
+!data/clean/iqr_uk.csv
+!data/clean/iqr_dubai.csv
+powerbi/data/
+*.pbix
+excel/*.csv
+
+# local files
+~$*
+__pycache__/
+*.pyc
+.env

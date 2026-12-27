@@ -1,0 +1,735 @@
+sale_year,area_name,txns,median_psm
+2019,AL MIZHAR FOURTH,1,3447.37
+2019,AL TWAR FIFTH,1,1614.58
+2019,Abu Hail,11,5591.59
+2019,Al Bada,10,9579.779999999999
+2019,Al Barsha Second,3,4036.47
+2019,Al Barsha South Fifth,223,8310.52
+2019,Al Barsha South Fourth,1407,9723.69
+2019,Al Barsha Third,6,3595.42
+2019,Al Barshaa South Second,253,12333.47
+2019,Al Barshaa South Third,531,10471.49
+2019,Al Garhoud,1,7736.47
+2019,Al Goze First,3,4360.34
+2019,Al Goze Fourth,253,5696.81
+2019,Al Hebiah Fifth,164,7242.88
+2019,Al Hebiah First,224,10153.79
+2019,Al Hebiah Fourth,760,7637.32
+2019,Al Hebiah Second,54,8741.26
+2019,Al Hebiah Sixth,39,7082.91
+2019,Al Hebiah Third,563,11633.5
+2019,Al Hudaiba,2,3309.765
+2019,Al Jadaf,191,14198.41
+2019,Al Jafliya,2,4858.165
+2019,Al Khairan First,1670,15684.44
+2019,Al Khawaneej First,2,6130.53
+2019,Al Kheeran,56,11167.265
+2019,Al Kifaf,60,15618.71
+2019,Al Mamzer,3,3844.25
+2019,Al Manara,10,6555.8150000000005
+2019,Al Merkadh,1412,16130.615
+2019,Al Mizhar First,11,3027.35
+2019,Al Mizhar Second,2,2918.715
+2019,Al Muteena,1,11236.84
+2019,Al Qusais Industrial Fourth,1,4537.31
+2019,Al Rashidiya,29,3459.85
+2019,Al Saffa First,1,3803.03
+2019,Al Saffa Second,5,5761.21
+2019,Al Safouh First,25,10332.72
+2019,Al Satwa,7,10225.61
+2019,Al Thanayah Fourth,242,6371.735000000001
+2019,Al Thanyah Fifth,980,9956.65
+2019,Al Thanyah First,39,12098.27
+2019,Al Thanyah Third,386,10350.15
+2019,Al Twar First,3,3306.88
+2019,Al Twar Fourth,5,2412.6
+2019,Al Twar Third,4,2621.005
+2019,Al Waheda,9,4736.07
+2019,Al Warqa Fourth,2,2875.105
+2019,Al Warqa Third,3,2599.6
+2019,Al Warsan First,1095,5063.85
+2019,Al Wasl,145,17721.04
+2019,Al Yelayiss 1,410,6926.280000000001
+2019,Al Yelayiss 2,496,6730.99
+2019,Al Yufrah 2,31,8909.47
+2019,Al Yufrah 3,13,10494.75
+2019,Burj Khalifa,1980,20177.285
+2019,Business Bay,1399,17733.37
+2019,Dubai Investment Park First,101,4969.08
+2019,Dubai Investment Park Second,21,7132.04
+2019,Ghadeer Al tair,1,6413.97
+2019,Hadaeq Sheikh Mohammed Bin Rashid,2045,14922.86
+2019,Hessyan First,3,6077.18
+2019,Hor Al Anz,9,7534.03
+2019,Hor Al Anz East,3,3175.35
+2019,Island 2,69,33251.0
+2019,Jabal Ali,217,6590.91
+2019,Jabal Ali First,702,7745.735
+2019,Jabal Ali Industrial Second,28,12593.27
+2019,Jumeirah First,711,18760.22
+2019,Jumeirah Second,1,5381.9
+2019,Jumeirah Third,2,4617.68
+2019,Madinat Al Mataar,1822,7623.51
+2019,Madinat Dubai Almelaheyah,12,16751.33
+2019,Madinat Hind 4,157,10254.43
+2019,Marsa Dubai,3057,16405.3
+2019,Me'Aisem First,451,7957.56
+2019,Mirdif,60,7490.4
+2019,Muhaisanah First,3,2152.78
+2019,Nad Al Hamar,5,3587.96
+2019,Nad Al Shiba,64,6285.9349999999995
+2019,Nad Al Shiba First,169,10212.32
+2019,Nad Al Shiba Second,1,1850.05
+2019,Nad Shamma,2,4138.450000000001
+2019,Nadd Hessa,536,7534.755
+2019,Palm Jumeirah,670,11508.04
+2019,Rega Al Buteen,6,8017.34
+2019,Saih Shuaib 2,39,7077.14
+2019,Trade Center Second,9,10183.93
+2019,Um Al Sheif,4,7606.47
+2019,Um Hurair Second,1,14538.45
+2019,Um Suqaim First,5,5381.94
+2019,Um Suqaim Second,6,7234.07
+2019,Um Suqaim Third,244,17372.595
+2019,Wadi Al Safa 2,703,4503.87
+2019,Wadi Al Safa 3,151,7019.1
+2019,Wadi Al Safa 5,1833,7985.92
+2019,Wadi Al Safa 6,271,4949.52
+2019,Wadi Al Safa 7,737,7664.03
+2019,Warsan Fourth,158,6788.985000000001
+2019,Zaabeel Second,333,20299.05
+2020,Abu Hail,11,5653.65
+2020,Al Bada,12,7355.325
+2020,Al Barsha First,3,13993.06
+2020,Al Barsha Second,9,4305.55
+2020,Al Barsha South Fifth,223,5961.25
+2020,Al Barsha South Fourth,1920,9556.17
+2020,Al Barsha Third,3,3444.44
+2020,Al Barshaa South First,1,3604.6
+2020,Al Barshaa South Second,155,12248.61
+2020,Al Barshaa South Third,738,10264.6
+2020,Al Garhoud,1,5045.58
+2020,Al Goze First,2,5680.965
+2020,Al Goze Fourth,138,4865.8099999999995
+2020,Al Hebiah Fifth,169,6101.48
+2020,Al Hebiah First,221,6722.06
+2020,Al Hebiah Fourth,1519,8560.29
+2020,Al Hebiah Second,90,11231.615
+2020,Al Hebiah Sixth,193,6969.7
+2020,Al Hebiah Third,488,9327.145
+2020,Al Jadaf,296,8825.455
+2020,Al Jafliya,2,5790.63
+2020,Al Khairan First,905,15884.93
+2020,Al Khawaneej First,2,5459.38
+2020,Al Kheeran,29,9380.57
+2020,Al Kifaf,56,13621.43
+2020,Al Mamzer,3,3427.17
+2020,Al Manara,4,7557.15
+2020,Al Merkadh,1569,16968.75
+2020,Al Mizhar First,6,3085.645
+2020,Al Mizhar Second,6,2782.4750000000004
+2020,Al Mizhar Third,1,3453.41
+2020,Al Rashidiya,13,3737.48
+2020,Al Saffa First,1,5114.02
+2020,Al Saffa Second,4,7538.6849999999995
+2020,Al Safouh First,9,9237.16
+2020,Al Satwa,15,10467.55
+2020,Al Thanayah Fourth,255,6247.8
+2020,Al Thanyah Fifth,849,9641.57
+2020,Al Thanyah First,21,8239.95
+2020,Al Thanyah Third,360,8947.345
+2020,Al Twar First,2,2220.465
+2020,Al Twar Fourth,1,3157.4
+2020,Al Twar Third,1,2368.05
+2020,Al Waheda,2,5232.6849999999995
+2020,Al Warqa Fourth,1,3271.06
+2020,Al Warqa Third,2,3143.37
+2020,Al Warsan First,951,5056.18
+2020,Al Wasl,55,16419.2
+2020,Al Yelayiss 1,243,6050.17
+2020,Al Yelayiss 2,1188,8668.535
+2020,Al Yufrah 1,77,6780.97
+2020,Al Yufrah 2,62,6236.64
+2020,Al Yufrah 3,12,6349.6
+2020,Burj Khalifa,1521,18880.6
+2020,Business Bay,1399,15834.34
+2020,Dubai Investment Park First,250,8360.56
+2020,Dubai Investment Park Second,15,4125.64
+2020,Hadaeq Sheikh Mohammed Bin Rashid,1070,11438.880000000001
+2020,Hessyan First,5,4718.2
+2020,Hor Al Anz,7,6708.5
+2020,Hor Al Anz East,1,2756.88
+2020,Island 2,32,36284.86
+2020,Jabal Ali,193,5271.74
+2020,Jabal Ali First,425,7924.11
+2020,Jabal Ali Industrial Second,84,12357.595
+2020,Jumeirah First,245,18604.42
+2020,Jumeirah Second,8,5817.1
+2020,Jumeirah Third,6,5665.9349999999995
+2020,Madinat Al Mataar,652,7578.62
+2020,Madinat Dubai Almelaheyah,5,15120.3
+2020,Madinat Hind 4,53,8614.32
+2020,Marsa Dubai,2371,14203.42
+2020,Me'Aisem First,269,6278.73
+2020,Mirdif,65,7391.23
+2020,Muhaisanah First,41,10225.71
+2020,Muhaisanah Third,2,2762.73
+2020,Nad Al Hamar,4,3037.325
+2020,Nad Al Shiba,50,5075.23
+2020,Nad Al Shiba First,232,10787.95
+2020,Nad Al Shiba Second,1,2915.23
+2020,Nadd Hessa,447,7222.63
+2020,Palm Jumeirah,708,15934.650000000001
+2020,Rega Al Buteen,3,7704.51
+2020,Saih Shuaib 2,36,4421.13
+2020,Trade Center Second,6,8651.82
+2020,Um Al Sheif,6,5561.335
+2020,Um Hurair Second,1,9275.58
+2020,Um Suqaim First,11,4664.35
+2020,Um Suqaim Second,4,7254.14
+2020,Um Suqaim Third,200,17534.055
+2020,Wadi Al Safa 2,420,8821.895
+2020,Wadi Al Safa 3,156,4740.88
+2020,Wadi Al Safa 5,1260,8061.02
+2020,Wadi Al Safa 6,296,5008.13
+2020,Wadi Al Safa 7,438,6852.64
+2020,Warsan Fourth,97,7117.24
+2020,World Islands,1,14535.55
+2020,Zaabeel Second,142,20713.410000000003
+2021,Abu Hail,10,7265.5599999999995
+2021,Al Bada,13,5979.97
+2021,Al Barsha First,2,11830.474999999999
+2021,Al Barsha Second,7,3806.82
+2021,Al Barsha South Fifth,251,6666.3
+2021,Al Barsha South Fourth,3235,9046.26
+2021,Al Barsha Third,2,3689.2650000000003
+2021,Al Barshaa South First,1,3189.31
+2021,Al Barshaa South Second,137,11587.52
+2021,Al Barshaa South Third,927,9243.57
+2021,Al Garhoud,1,6054.73
+2021,Al Goze First,4,3565.545
+2021,Al Goze Fourth,86,5489.335
+2021,Al Hebiah Fifth,247,5571.34
+2021,Al Hebiah First,444,8191.3
+2021,Al Hebiah Fourth,1964,9358.79
+2021,Al Hebiah Second,187,11762.88
+2021,Al Hebiah Sixth,211,8529.41
+2021,Al Hebiah Third,870,10804.68
+2021,Al Jadaf,721,8914.98
+2021,Al Jafliya,4,7088.2
+2021,Al Khairan First,923,18202.08
+2021,Al Khawaneej Second,1,2883.48
+2021,Al Kheeran,38,9694.335
+2021,Al Kifaf,104,14499.295
+2021,Al Mamzer,4,3441.98
+2021,Al Manara,3,9076.96
+2021,Al Merkadh,2331,17479.4
+2021,Al Mizhar First,2,3184.3199999999997
+2021,Al Mizhar Second,1,3496.28
+2021,Al Mizhar Third,1,3072.63
+2021,Al Muteena,2,7664.83
+2021,Al Qusais Industrial Fourth,1,6079.95
+2021,Al Rashidiya,22,3886.6000000000004
+2021,Al Saffa First,1,3587.96
+2021,Al Saffa Second,5,5857.93
+2021,Al Safouh First,24,9479.869999999999
+2021,Al Safouh Second,199,23996.93
+2021,Al Satwa,13,10333.25
+2021,Al Thanayah Fourth,392,8133.405000000001
+2021,Al Thanyah Fifth,2494,10746.14
+2021,Al Thanyah First,31,8292.97
+2021,Al Thanyah Third,545,10701.84
+2021,Al Twar Fourth,3,3015.75
+2021,Al Twar Second,2,3339.01
+2021,Al Twar Third,2,3644.675
+2021,Al Waheda,10,3574.4049999999997
+2021,Al Warqa Second,1,3085.01
+2021,Al Warqa Third,3,4099.21
+2021,Al Warsan First,1321,4547.73
+2021,Al Wasl,166,17033.245
+2021,Al Yelayiss 1,342,7261.57
+2021,Al Yelayiss 2,1152,8602.89
+2021,Al Yufrah 1,592,7757.98
+2021,Al Yufrah 2,247,7305.77
+2021,Al Yufrah 3,211,7580.09
+2021,Burj Khalifa,2294,18671.165
+2021,Business Bay,3908,15175.835
+2021,Dubai Investment Park First,449,9538.22
+2021,Dubai Investment Park Second,32,4880.6
+2021,Ghadeer Al tair,2,2989.98
+2021,Hadaeq Sheikh Mohammed Bin Rashid,2437,12616.2
+2021,Hessyan First,6,4505.955
+2021,Hor Al Anz,18,6296.785
+2021,Hor Al Anz East,3,3587.96
+2021,Island 2,15,25418.88
+2021,Jabal Ali,273,5182.93
+2021,Jabal Ali First,553,8928.57
+2021,Jabal Ali Industrial Second,118,9758.54
+2021,Jumeirah First,482,19748.985
+2021,Jumeirah Second,14,7315.275
+2021,Jumeirah Third,7,7451.94
+2021,Madinat Al Mataar,668,7300.035
+2021,Madinat Dubai Almelaheyah,2,15131.075
+2021,Madinat Hind 4,61,9814.86
+2021,Mankhool,3,6729.08
+2021,Marsa Dubai,5460,20139.335
+2021,Me'Aisem First,860,10888.689999999999
+2021,Mirdif,163,10340.27
+2021,Muhaisanah First,226,12100.335
+2021,Nad Al Hamar,5,3229.17
+2021,Nad Al Shiba,88,5167.76
+2021,Nad Al Shiba First,343,12624.72
+2021,Nadd Hessa,519,6656.02
+2021,Palm Jumeirah,1297,17565.57
+2021,Port Saeed,1,6745.66
+2021,Rega Al Buteen,8,6844.955
+2021,Saih Shuaib 2,9,7571.17
+2021,Trade Center Second,22,9460.92
+2021,Um Al Sheif,5,6678.63
+2021,Um Hurair Second,1,17810.37
+2021,Um Suqaim First,13,6410.26
+2021,Um Suqaim Second,5,7912.84
+2021,Um Suqaim Third,362,18204.595
+2021,Wadi Al Safa 2,270,4917.335
+2021,Wadi Al Safa 3,456,9712.025
+2021,Wadi Al Safa 5,2536,8490.87
+2021,Wadi Al Safa 6,448,6583.139999999999
+2021,Wadi Al Safa 7,870,7679.765
+2021,Warsan Fourth,230,4843.780000000001
+2021,Zaabeel Second,247,22387.29
+2022,AL MIZHAR FOURTH,1,4226.92
+2022,AL TWAR FIFTH,3,4305.55
+2022,Abu Hail,21,7322.51
+2022,Al Bada,16,9687.505
+2022,Al Baraha,1,19749.84
+2022,Al Barsha First,10,11150.965
+2022,Al Barsha Second,12,4126.15
+2022,Al Barsha South Fifth,636,10226.915
+2022,Al Barsha South Fourth,5469,10143.7
+2022,Al Barsha Third,8,4278.695
+2022,Al Barshaa South First,1,3290.64
+2022,Al Barshaa South Second,129,9553.32
+2022,Al Barshaa South Third,2595,12099.5
+2022,Al Garhoud,1,4307.64
+2022,Al Goze First,9,4484.98
+2022,Al Goze Fourth,82,5999.34
+2022,Al Hebiah Fifth,419,6797.26
+2022,Al Hebiah First,322,7089.91
+2022,Al Hebiah Fourth,1221,7386.36
+2022,Al Hebiah Second,128,11551.535
+2022,Al Hebiah Sixth,780,11055.145
+2022,Al Hebiah Third,1112,11098.42
+2022,Al Jadaf,1024,12194.130000000001
+2022,Al Jafliya,7,4204.0
+2022,Al Khairan First,3487,19207.35
+2022,Al Khawaneej First,3,3028.22
+2022,Al Khawaneej Second,1,2798.62
+2022,Al Kheeran,41,12760.94
+2022,Al Kifaf,466,17364.57
+2022,Al Mamzer,7,3587.96
+2022,Al Manara,11,7339.03
+2022,Al Merkadh,5001,18298.71
+2022,Al Mizhar First,6,3665.205
+2022,Al Mizhar Second,5,3623.13
+2022,Al Muteena,1,11524.72
+2022,Al Qusais Industrial Fourth,4,6641.29
+2022,Al Rashidiya,26,3595.6400000000003
+2022,Al Saffa First,1,5504.28
+2022,Al Saffa Second,2,5346.055
+2022,Al Safouh First,11,10990.4
+2022,Al Safouh Second,301,26919.22
+2022,Al Satwa,16,12916.56
+2022,Al Thanayah Fourth,459,9275.36
+2022,Al Thanyah Fifth,1781,11081.16
+2022,Al Thanyah First,103,8734.34
+2022,Al Thanyah Third,907,13665.82
+2022,Al Twar First,2,3018.94
+2022,Al Twar Fourth,5,3442.22
+2022,Al Twar Second,3,3229.17
+2022,Al Waheda,12,4305.52
+2022,Al Warqa Third,4,4064.625
+2022,Al Warsan First,1648,4777.78
+2022,Al Wasl,2170,21858.29
+2022,Al Yelayiss 1,258,8107.535
+2022,Al Yelayiss 2,833,8901.39
+2022,Al Yufrah 1,757,8643.96
+2022,Al Yufrah 2,262,7389.24
+2022,Al Yufrah 3,93,7411.07
+2022,Burj Khalifa,4658,24894.660000000003
+2022,Business Bay,7815,19269.86
+2022,Dubai Investment Park First,423,8198.7
+2022,Dubai Investment Park Second,31,4854.37
+2022,Ghadeer Al tair,5,4783.97
+2022,Hadaeq Sheikh Mohammed Bin Rashid,3212,17588.785000000003
+2022,Hessyan First,14,5165.844999999999
+2022,Hor Al Anz,18,7796.549999999999
+2022,Hor Al Anz East,1,3196.88
+2022,Island 2,9,42773.03
+2022,Jabal Ali,391,5520.41
+2022,Jabal Ali First,1932,11078.35
+2022,Jabal Ali Industrial Second,157,12455.62
+2022,Jumeirah First,664,25152.33
+2022,Jumeirah Second,21,41043.94
+2022,Jumeirah Third,12,7371.835
+2022,Madinat Al Mataar,1995,7039.18
+2022,Madinat Dubai Almelaheyah,309,18150.85
+2022,Madinat Hind 4,98,9400.955
+2022,Mankhool,4,4989.97
+2022,Marsa Dubai,6471,22485.14
+2022,Me'Aisem First,990,10512.494999999999
+2022,Mirdif,443,10782.3
+2022,Muhaisanah First,401,12441.34
+2022,Muhaisanah Third,1,3070.64
+2022,Nad Al Hamar,6,3403.175
+2022,Nad Al Shiba,95,6194.57
+2022,Nad Al Shiba First,342,12971.955
+2022,Nad Al Shiba Fourth,4,4465.844999999999
+2022,Nad Shamma,1,3089.65
+2022,Nadd Hessa,842,6834.825
+2022,Palm Jumeirah,2437,30845.16
+2022,Rega Al Buteen,17,7039.77
+2022,Saih Shuaib 1,1,5245.05
+2022,Saih Shuaib 2,11,5442.18
+2022,Trade Center Second,24,11192.78
+2022,Um Al Sheif,70,7585.105
+2022,Um Hurair Second,4,14509.935000000001
+2022,Um Suqaim First,14,7307.3099999999995
+2022,Um Suqaim Second,14,8456.395
+2022,Um Suqaim Third,989,22471.91
+2022,Wadi Al Safa 2,226,5206.195
+2022,Wadi Al Safa 3,479,10654.83
+2022,Wadi Al Safa 5,2843,9131.56
+2022,Wadi Al Safa 6,405,8049.99
+2022,Wadi Al Safa 7,1340,9311.555
+2022,Warsan Fourth,130,5542.93
+2022,Zaabeel First,100,41109.8
+2022,Zaabeel Second,252,21719.8
+2023,AL MIZHAR FOURTH,2,3196.5550000000003
+2023,Abu Hail,20,6099.504999999999
+2023,Al Aweer First,1,14409.22
+2023,Al Bada,25,7175.92
+2023,Al Barsha First,19,10818.61
+2023,Al Barsha Second,12,4999.555
+2023,Al Barsha South Fifth,1581,12556.83
+2023,Al Barsha South Fourth,13289,12378.46
+2023,Al Barsha Third,9,4099.54
+2023,Al Barshaa South First,5,3887.58
+2023,Al Barshaa South Second,878,12667.119999999999
+2023,Al Barshaa South Third,4352,13308.575
+2023,Al Garhoud,3,4036.47
+2023,Al Goze First,19,3549.94
+2023,Al Goze Fourth,124,6974.389999999999
+2023,Al Hebiah Fifth,370,6972.41
+2023,Al Hebiah First,728,9253.775000000001
+2023,Al Hebiah Fourth,2123,8880.26
+2023,Al Hebiah Second,694,13247.535
+2023,Al Hebiah Sixth,795,12476.19
+2023,Al Hebiah Third,1750,12564.275
+2023,Al Jadaf,970,15701.79
+2023,Al Jafliya,6,5575.355
+2023,Al Khairan First,4525,22193.99
+2023,Al Khawaneej First,1,4911.88
+2023,Al Kheeran,50,12590.99
+2023,Al Kifaf,689,19022.18
+2023,Al Mamzer,6,3948.05
+2023,Al Manara,6,9328.69
+2023,Al Merkadh,8446,19671.18
+2023,Al Mizhar First,5,3049.76
+2023,Al Mizhar Second,4,3066.495
+2023,Al Muteena,2,11227.325
+2023,Al Qusais Industrial Fourth,2,7059.870000000001
+2023,Al Rashidiya,32,3886.92
+2023,Al Saffa First,4,6221.785
+2023,Al Saffa Second,5,9687.49
+2023,Al Safouh First,111,11903.08
+2023,Al Safouh Second,165,33621.73
+2023,Al Satwa,20,13142.6
+2023,Al Thanayah Fourth,455,11343.69
+2023,Al Thanyah Fifth,4185,16817.94
+2023,Al Thanyah First,117,8812.49
+2023,Al Thanyah Third,883,14355.63
+2023,Al Twar First,3,3013.9
+2023,Al Twar Fourth,5,3027.35
+2023,Al Twar Second,2,2865.25
+2023,Al Twar Third,4,2889.7749999999996
+2023,Al Waheda,11,3946.75
+2023,Al Warqa Fourth,1,3886.82
+2023,Al Warqa Second,3,3401.74
+2023,Al Warqa Third,3,3970.1
+2023,Al Warsan First,2092,5555.56
+2023,Al Wasl,1357,25438.23
+2023,Al Yelayiss 1,378,9077.895
+2023,Al Yelayiss 2,2950,11018.1
+2023,Al Yufrah 1,1762,10729.224999999999
+2023,Al Yufrah 2,22,7546.81
+2023,Al Yufrah 3,12,7346.925
+2023,Burj Khalifa,4727,25944.73
+2023,Business Bay,7827,23259.76
+2023,Dubai Investment Park First,324,9048.415
+2023,Dubai Investment Park Second,57,5256.87
+2023,Ghadeer Al tair,3,4484.98
+2023,Hadaeq Sheikh Mohammed Bin Rashid,5164,21097.945
+2023,Hessyan First,21,5287.81
+2023,Hor Al Anz,16,5753.9
+2023,Island 2,1,29043.41
+2023,Jabal Ali,494,6734.69
+2023,Jabal Ali First,2189,11633.66
+2023,Jabal Ali Industrial Second,168,12351.6
+2023,Jumeirah First,279,27810.17
+2023,Jumeirah Second,11,8667.76
+2023,Jumeirah Third,15,8513.2
+2023,Madinat Al Mataar,2398,9890.150000000001
+2023,Madinat Dubai Almelaheyah,1812,20217.9
+2023,Madinat Hind 4,137,8671.54
+2023,Mankhool,5,3870.37
+2023,Marsa Dubai,8318,30891.655
+2023,Me'Aisem First,1543,11587.0
+2023,Mirdif,404,12036.285
+2023,Muhaisanah First,120,13980.605
+2023,Muhaisanah Third,2,2798.56
+2023,Nad Al Hamar,12,3302.715
+2023,Nad Al Shiba,153,6610.84
+2023,Nad Al Shiba First,576,15102.165
+2023,Nad Al Shiba Fourth,1,5721.54
+2023,Nadd Hessa,1344,7876.299999999999
+2023,Palm Deira,367,27030.56
+2023,Palm Jumeirah,1664,26851.1
+2023,Port Saeed,1,25222.9
+2023,Rega Al Buteen,7,7020.41
+2023,Saih Shuaib 2,29,6212.83
+2023,Trade Center Second,55,12753.15
+2023,Um Al Sheif,18,9971.62
+2023,Um Hurair Second,8,14751.029999999999
+2023,Um Suqaim First,15,9041.59
+2023,Um Suqaim Second,22,9206.35
+2023,Um Suqaim Third,946,25462.105000000003
+2023,Wadi Al Safa 2,545,8767.82
+2023,Wadi Al Safa 3,1549,16367.25
+2023,Wadi Al Safa 4,113,9588.07
+2023,Wadi Al Safa 5,4578,10495.244999999999
+2023,Wadi Al Safa 6,411,9634.46
+2023,Wadi Al Safa 7,796,9790.78
+2023,Warsan Fourth,307,8186.66
+2023,World Islands,11,23456.77
+2023,Zaabeel First,138,41578.965
+2023,Zaabeel Second,848,26613.15
+2024,AL MIZHAR FOURTH,1,4124.83
+2024,Abu Hail,19,6329.11
+2024,Al Bada,35,7624.46
+2024,Al Baraha,2,4552.15
+2024,Al Barsha First,25,12426.6
+2024,Al Barsha Second,14,4217.095
+2024,Al Barsha South Fifth,2836,14919.28
+2024,Al Barsha South Fourth,16464,13994.715
+2024,Al Barsha Third,16,5202.54
+2024,Al Barshaa South Second,2665,15929.16
+2024,Al Barshaa South Third,4667,14222.5
+2024,Al Garhoud,4,5274.305
+2024,Al Goze First,15,4951.33
+2024,Al Goze Fourth,162,8007.13
+2024,Al Hebiah Fifth,2242,17504.28
+2024,Al Hebiah First,2140,19859.5
+2024,Al Hebiah Fourth,3720,13688.425
+2024,Al Hebiah Second,929,14806.92
+2024,Al Hebiah Sixth,801,14381.21
+2024,Al Hebiah Third,1486,14792.025
+2024,Al Jadaf,1684,17590.02
+2024,Al Jafliya,9,4867.86
+2024,Al Khairan First,4042,25641.63
+2024,Al Khawaneej First,4,3392.19
+2024,Al Kheeran,87,16215.69
+2024,Al Kifaf,852,21889.645
+2024,Al Mamzer,5,4158.78
+2024,Al Manara,8,8951.975
+2024,Al Merkadh,6877,20105.9
+2024,Al Mizhar First,17,3607.5
+2024,Al Mizhar Second,5,3261.79
+2024,Al Muteena,1,10763.9
+2024,Al Qusais Industrial Fourth,3,7411.89
+2024,Al Rashidiya,37,3472.22
+2024,Al Saffa First,2,7806.925
+2024,Al Saffa Second,9,10094.09
+2024,Al Safouh First,77,15130.39
+2024,Al Safouh Second,419,33679.63
+2024,Al Satwa,308,20002.254999999997
+2024,Al Thanayah Fourth,476,14155.765
+2024,Al Thanyah Fifth,4270,19884.575
+2024,Al Thanyah First,89,11688.33
+2024,Al Thanyah Third,845,17035.78
+2024,Al Twar First,8,3101.4
+2024,Al Twar Fourth,5,2996.76
+2024,Al Twar Second,5,3336.81
+2024,Al Twar Third,6,3345.165
+2024,Al Waheda,17,4036.46
+2024,Al Warqa Fourth,2,3140.365
+2024,Al Warqa Second,4,4070.9399999999996
+2024,Al Warqa Third,9,3469.35
+2024,Al Warsan First,1807,6044.78
+2024,Al Wasl,1658,29918.975
+2024,Al Yelayiss 1,391,11478.93
+2024,Al Yelayiss 2,3102,12572.215
+2024,Al Yufrah 1,2928,13213.32
+2024,Bukadra,4137,25725.75
+2024,Burj Khalifa,4092,27210.465
+2024,Business Bay,9778,25342.045
+2024,Dubai Investment Park First,626,10871.55
+2024,Dubai Investment Park Second,1766,17063.82
+2024,Ghadeer Al tair,1,7142.22
+2024,Hadaeq Sheikh Mohammed Bin Rashid,7025,24335.33
+2024,Hessyan First,27,6335.46
+2024,Hor Al Anz,22,6786.42
+2024,Hor Al Anz East,3,2935.62
+2024,Island 2,1,23972.77
+2024,Jabal Ali,559,8241.76
+2024,Jabal Ali First,4865,12914.39
+2024,Jabal Ali Industrial Second,612,13972.71
+2024,Jumeirah First,215,29916.23
+2024,Jumeirah Second,52,44140.21000000001
+2024,Jumeirah Third,16,9938.665
+2024,Madinat Al Mataar,7002,15177.18
+2024,Madinat Dubai Almelaheyah,4948,25331.815
+2024,Madinat Hind 4,1681,12953.67
+2024,Mankhool,4,5439.030000000001
+2024,Marsa Dubai,6719,22583.3
+2024,Me'Aisem First,2538,13005.525000000001
+2024,Mirdif,370,12506.26
+2024,Muhaisanah First,47,13034.78
+2024,Nad Al Hamar,42,10302.185
+2024,Nad Al Shiba,186,7708.215
+2024,Nad Al Shiba First,911,16285.75
+2024,Nadd Hessa,1776,9852.485
+2024,Palm Deira,1090,22966.0
+2024,Palm Jumeirah,1156,25628.985
+2024,Port Saeed,1,10686.93
+2024,Ras Al Khor Industrial First,2529,23142.46
+2024,Rega Al Buteen,10,8431.745
+2024,Saih Shuaib 2,307,10763.91
+2024,Trade Center Second,45,14411.06
+2024,Um Al Sheif,7,9725.0
+2024,Um Hurair Second,3,17844.4
+2024,Um Suqaim First,27,9183.61
+2024,Um Suqaim Second,13,10791.37
+2024,Um Suqaim Third,736,28986.879999999997
+2024,Wadi Al Safa 2,1222,10812.925
+2024,Wadi Al Safa 3,2885,14990.39
+2024,Wadi Al Safa 4,1555,17466.0
+2024,Wadi Al Safa 5,7709,13708.64
+2024,Wadi Al Safa 6,405,12225.61
+2024,Wadi Al Safa 7,1565,10991.38
+2024,Warsan Fourth,811,8678.4
+2024,World Islands,16,18194.92
+2024,Zaabeel First,1733,28746.46
+2024,Zaabeel Second,443,28026.4
+2025,AL TWAR FIFTH,2,4220.385
+2025,Abu Hail,25,6243.81
+2025,Al Aweer Second,2,4683.29
+2025,Al Bada,38,9787.375
+2025,Al Barsha First,102,17758.43
+2025,Al Barsha Second,18,5221.025
+2025,Al Barsha South Fifth,5123,16666.67
+2025,Al Barsha South Fourth,17735,15852.19
+2025,Al Barsha Third,9,5754.43
+2025,Al Barshaa South First,1,4338.9
+2025,Al Barshaa South Second,5376,17901.895
+2025,Al Barshaa South Third,3697,15340.61
+2025,Al Garhoud,1,7351.37
+2025,Al Goze First,13,4541.02
+2025,Al Goze Fourth,195,8665.51
+2025,Al Hebiah Fifth,1281,17014.67
+2025,Al Hebiah First,5837,20559.27
+2025,Al Hebiah Fourth,3469,13849.87
+2025,Al Hebiah Second,1399,15326.98
+2025,Al Hebiah Sixth,554,15923.765
+2025,Al Hebiah Third,1565,15546.64
+2025,Al Hudaiba,1,4829.84
+2025,Al Jadaf,2899,20185.75
+2025,Al Jafliya,19,5931.2
+2025,Al Khairan First,3818,26261.25
+2025,Al Khawaneej First,2,3439.93
+2025,Al Khawaneej Second,1,3390.63
+2025,Al Kheeran,75,17065.39
+2025,Al Kifaf,775,23491.23
+2025,Al Mamzer,6,4089.5150000000003
+2025,Al Manara,8,10556.904999999999
+2025,Al Merkadh,3095,22077.45
+2025,Al Mizhar First,8,3351.97
+2025,Al Mizhar Second,10,3498.48
+2025,Al Muteena,2,6518.360000000001
+2025,Al Qusais Industrial Fifth,71,6457.73
+2025,Al Qusais Industrial Fourth,14,7345.955
+2025,Al Rashidiya,45,3531.9
+2025,Al Saffa First,5,8969.9
+2025,Al Saffa Second,7,10172.07
+2025,Al Safouh First,103,16935.3
+2025,Al Safouh Second,467,23858.02
+2025,Al Satwa,1236,23309.565
+2025,Al Thanayah Fourth,466,16921.86
+2025,Al Thanyah Fifth,3815,23417.94
+2025,Al Thanyah First,178,15762.36
+2025,Al Thanyah Third,771,19551.96
+2025,Al Twar First,5,3075.4
+2025,Al Twar Fourth,10,4074.425
+2025,Al Twar Second,2,3351.4449999999997
+2025,Al Twar Third,3,3587.96
+2025,Al Waheda,35,4483.3
+2025,Al Warqa Fourth,1,3658.65
+2025,Al Warqa Second,4,3390.08
+2025,Al Warqa Third,7,3979.61
+2025,Al Warsan First,1758,6877.969999999999
+2025,Al Wasl,2048,33444.825
+2025,Al Yelayiss 1,439,12940.07
+2025,Al Yelayiss 2,2737,15315.61
+2025,Al Yufrah 1,2457,15016.26
+2025,Bukadra,4482,26264.11
+2025,Burj Khalifa,3790,29545.485
+2025,Business Bay,11499,27028.4
+2025,Dubai Investment Park First,278,10930.33
+2025,Dubai Investment Park Second,5727,16129.67
+2025,Hadaeq Sheikh Mohammed Bin Rashid,4555,26014.52
+2025,Hessyan First,26,7948.285
+2025,Hor Al Anz,35,6675.57
+2025,Hor Al Anz East,3,3342.87
+2025,Jabal Ali,663,9420.0
+2025,Jabal Ali First,6360,15338.529999999999
+2025,Jabal Ali Industrial Second,708,14013.32
+2025,Jumeirah First,263,31557.69
+2025,Jumeirah Second,42,35690.865000000005
+2025,Jumeirah Third,16,12412.655
+2025,Madinat Al Mataar,9693,17013.28
+2025,Madinat Dubai Almelaheyah,5454,32113.42
+2025,Madinat Hind 4,292,12735.2
+2025,Mankhool,7,4393.38
+2025,Marsa Dubai,6558,28029.64
+2025,Me'Aisem First,5550,14318.44
+2025,Mirdif,261,12645.87
+2025,Muhaisanah First,59,14030.16
+2025,Muhaisanah Third,3,3587.96
+2025,Nad Al Hamar,67,11657.73
+2025,Nad Al Shiba,160,8947.279999999999
+2025,Nad Al Shiba First,948,21799.225
+2025,Nad Al Shiba Second,1,3872.23
+2025,Nad Shamma,2,3140.165
+2025,Nadd Hessa,3846,16695.0
+2025,Palm Deira,4218,25981.8
+2025,Palm Jabal Ali,86,37676.21
+2025,Palm Jumeirah,1067,29221.17
+2025,Ras Al Khor Industrial First,852,24757.02
+2025,Rega Al Buteen,9,9511.92
+2025,Saih Shuaib 2,1036,15500.154999999999
+2025,Trade Center First,355,39316.56
+2025,Trade Center Second,561,49387.1
+2025,Um Al Sheif,11,10979.19
+2025,Um Hurair Second,10,18763.0
+2025,Um Suqaim First,13,14197.99
+2025,Um Suqaim Second,20,12288.8
+2025,Um Suqaim Third,356,30128.475
+2025,Wadi Al Safa 2,2056,14767.83
+2025,Wadi Al Safa 3,5524,16169.32
+2025,Wadi Al Safa 4,2549,20693.17
+2025,Wadi Al Safa 5,10883,15161.01
+2025,Wadi Al Safa 6,351,14629.29
+2025,Wadi Al Safa 7,1651,13692.6
+2025,Warsan Fourth,1422,11290.775
+2025,World Islands,8,22632.695
+2025,Zaabeel First,112,30771.42
+2025,Zaabeel Second,618,31251.68

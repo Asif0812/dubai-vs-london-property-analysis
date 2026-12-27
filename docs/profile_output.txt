@@ -1,0 +1,265 @@
+
+============================================================
+UK LONDON: shape
+============================================================
+(787609, 18)
+
+============================================================
+UK: khaali (empty) values per column
+============================================================
+transaction_id           0
+price                    0
+date_of_transfer         0
+postcode              2763
+property_type            0
+old_new                  0
+duration                 0
+paon                     0
+saon                485731
+street                 101
+locality            738531
+town_city                0
+district                 0
+county                   0
+ppd_category             0
+record_status            0
+price_num                0
+date                     0
+dtype: int64
+
+============================================================
+UK: duplicate transaction_id
+============================================================
+0
+
+============================================================
+UK: price
+============================================================
+count    7.876090e+05
+mean     8.279057e+05
+std      3.618405e+06
+min      1.000000e+00
+1%       2.750000e+04
+25%      3.600000e+05
+50%      4.975000e+05
+75%      7.250000e+05
+99%      5.501831e+06
+max      7.930200e+08
+Name: price_num, dtype: float64
+price <= 10,000: 4189
+price >= 20,000,000: 1811
+
+============================================================
+UK: date
+============================================================
+min: 2019-01-01 00:00:00 | max: 2025-12-31 00:00:00 | parse fail: 0
+date
+2019    108245
+2020     98189
+2021    143534
+2022    122814
+2023     96558
+2024    106909
+2025    111360
+dtype: int64
+
+============================================================
+UK: property_type
+============================================================
+property_type
+F    403483
+T    198042
+S    104306
+O     47610
+D     34168
+Name: count, dtype: int64
+
+============================================================
+UK: old_new
+============================================================
+old_new
+N    700639
+Y     86970
+Name: count, dtype: int64
+
+============================================================
+UK: duration
+============================================================
+duration
+L    430646
+F    356963
+Name: count, dtype: int64
+
+============================================================
+UK: ppd_category
+============================================================
+ppd_category
+A    625410
+B    162199
+Name: count, dtype: int64
+
+============================================================
+UK: record_status
+============================================================
+record_status
+A    787609
+Name: count, dtype: int64
+
+============================================================
+DUBAI 2019-2025: shape
+============================================================
+(750940, 21)
+date
+2019     36925
+2020     33102
+2021     59424
+2022     95471
+2023    131800
+2024    179416
+2025    214802
+dtype: int64
+
+============================================================
+DUBAI: reg_type_label
+============================================================
+reg_type_label
+Off-Plan    410430
+Ready       340510
+Name: count, dtype: int64
+
+============================================================
+DUBAI: property_type_label
+============================================================
+property_type_label
+Unit        582879
+Villa        93455
+Land         71884
+Building      2722
+Name: count, dtype: int64
+
+============================================================
+DUBAI: property_sub_type
+============================================================
+property_sub_type
+Flat                  539846
+NaN                    97674
+Villa                  70351
+Office                 16641
+Hotel Apartment        12519
+Hotel Rooms             7939
+Shop                    5634
+Stacked Townhouses       151
+Workshop                  48
+Show Rooms                39
+Building                  37
+Warehouse                 26
+Clinic                    13
+Hotel                     10
+Gymnasium                  8
+Name: count, dtype: int64
+
+============================================================
+DUBAI: usage_label
+============================================================
+usage_label
+Residential    666735
+Commercial      46349
+Other           37856
+Name: count, dtype: int64
+
+============================================================
+DUBAI: procedure_name_en
+============================================================
+procedure_name_en
+Sell - Pre registration                      408730
+Sell                                         225570
+Delayed Sell                                  98145
+Sell Development                               7271
+Lease to Own Registration                      4278
+Development Registration                       2417
+Sale On Payment Plan                           1989
+Development Registration Pre-Registration      1549
+Delayed Development                             262
+Delayed Sell Lease to Own Registration          255
+Delayed Sell Development                        146
+Sell Development - Pre Registration             111
+Adding Land By Sell                              64
+Lease to Own on Development Registration         46
+Delayed Lease to Own Registration                43
+Name: count, dtype: int64
+
+============================================================
+DUBAI: quality_flags
+============================================================
+quality_flags
+0    735645
+4     14856
+2       218
+5       107
+6        89
+3        22
+7         3
+Name: count, dtype: int64
+
+============================================================
+DUBAI: price_aed
+============================================================
+count    7.509400e+05
+mean     2.884973e+06
+std      1.466491e+07
+min      1.000000e+00
+1%       2.475105e+05
+25%      8.500000e+05
+50%      1.500000e+06
+75%      2.673691e+06
+99%      2.375000e+07
+max      3.869204e+09
+Name: price_aed, dtype: float64
+price_aed < 10,000: 125
+
+============================================================
+DUBAI: area_sqm
+============================================================
+count    7.509400e+05
+mean     1.124892e+03
+std      4.039314e+05
+min      1.000000e-02
+1%       2.921000e+01
+25%      6.313000e+01
+50%      9.151000e+01
+75%      1.559800e+02
+99%      1.770227e+03
+max      3.421034e+08
+Name: area_sqm, dtype: float64
+area_sqm <= 10: 503
+
+============================================================
+DUBAI: missing values
+============================================================
+transaction_id              0
+instance_date               0
+reg_type_label              0
+area_id                     0
+area_name_en                0
+project_name            83740
+master_project_name     93752
+building_name          168061
+property_type_label         0
+property_sub_type       97674
+usage_label                 0
+rooms_bucket           120712
+has_parking                 0
+area_sqm                    0
+price_aed                   0
+price_psf                  28
+procedure_id                0
+procedure_name_en           0
+is_pre_registration         0
+quality_flags               0
+date                        0
+dtype: int64
+
+============================================================
+DUBAI: duplicate transaction_id
+============================================================
+0

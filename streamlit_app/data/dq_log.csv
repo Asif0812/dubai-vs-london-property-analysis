@@ -1,0 +1,19 @@
+dataset,step,rows,note
+UK London,"1. Rows loaded (Greater London, 2019-2025)",787609,"HM Land Registry yearly files, London filter"
+UK London,2. Delete-marked rows (status D),0,Yearly files already apply changes
+UK London,3. Duplicate transaction IDs,0,None found
+UK London,"4. Price <= 10,000 (flagged)",4189,Nominal or non-market sales
+UK London,5. Category B (flagged),162199,"Repossessions, buy-to-let, non-private buyers"
+UK London,6. Property type Other (flagged),47610,"Non-residential, not comparable with homes"
+UK London,"7. Price >= 20,000,000 (watch only)",1811,"Kept, possible prime London sales"
+UK London,8. Excluded from core price analysis,162206,"Rules overlap, mostly inside Category B"
+UK London,9. Core rows,625403,Used for price analysis
+Dubai,1. Rows in source file (1975-2026),1397311,"Dubai Real Estate Data, derived from DLD open data"
+Dubai,2. Outside 2019-2025 window,646371,Date window filter
+Dubai,3. Rows in window,750940,Used for volume analysis
+Dubai,4. Publisher flag: price floor,132,"Price missing or <= AED 10,000, kept and flagged"
+Dubai,5. Publisher flag: area range,332,"Area outside 5 to 100,000 sqm, kept and flagged"
+Dubai,6. Publisher flag: price per sqft outlier,15055,"Outside P1-P99 of its group, kept and flagged"
+Dubai,7. Any publisher flag,15295,Rows can have more than one flag
+Dubai,8. Not a residential Unit or Villa,125702,"Land, Building, Commercial, Other"
+Dubai,9. Core rows (price per sqm),614718,Flags = 0 and residential Unit or Villa

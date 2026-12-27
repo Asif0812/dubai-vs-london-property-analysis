@@ -1,0 +1,29 @@
+{
+  "name": "Property Dark",
+  "dataColors": ["#8F88E8", "#2BB88A", "#9FE1CB", "#F2A65A", "#5B8DEF", "#E06C75", "#C9B8FF", "#7DD3C0"],
+  "background": "#243049",
+  "foreground": "#E5E7EB",
+  "tableAccent": "#8F88E8",
+  "good": "#2BB88A",
+  "neutral": "#F2A65A",
+  "bad": "#E06C75",
+  "textClasses": {
+    "callout": { "fontSize": 28, "fontFace": "Segoe UI Semibold", "color": "#FFFFFF" },
+    "title": { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#FFFFFF" },
+    "header": { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#E5E7EB" },
+    "label": { "fontSize": 10, "fontFace": "Segoe UI", "color": "#D1D5DB" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#243049" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#34425F" } }, "radius": 8 }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#172033" } }, "transparency": 0 }]
+      }
+    }
+  }
+}
